@@ -404,7 +404,9 @@ nav:
 - Windows Privilege Escalation:
     - windows-privilege-escalation/situational-awareness.md
     - windows-privilege-escalation/initial-enumeration.md
+    - windows-privilege-escalation/credential-hunting.md
     - windows-privilege-escalation/communication-with-processes.md
+    - windows-privilege-escalation/vulnerable-services.md
     - windows-privilege-escalation/seimpersonateprivilege.md
     - windows-privilege-escalation/sedebugprivilege.md
     - windows-privilege-escalation/setakeownershipprivilege.md
@@ -421,7 +423,5 @@ nav:
     - windows-privilege-escalation/printnightmare-from-linux.md
     - windows-privilege-escalation/mozilla-maintenance-service.md
     - windows-privilege-escalation/sysax-ftp-automation.md
-    - windows-privilege-escalation/vulnerable-services.md
-    - windows-privilege-escalation/credential-hunting.md
     - windows-privilege-escalation/citrix-breakout.md
     - windows-privilege-escalation/interacting-with-users.md
