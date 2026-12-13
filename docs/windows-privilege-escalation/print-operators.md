@@ -201,7 +201,7 @@ Filename          : C:\Tools\Capcom.sys
     ```
 
 ```sh
-my@attack:~$ x86_64-w64-mingw32-gcc -o eoploaddriver.exe eoploaddriver.cpp
+my@attack:~$ x86_64-w64-mingw32-gcc eoploaddriver.cpp -o eoploaddriver.exe
 ```
 
 #### Executing
