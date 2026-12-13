@@ -55,7 +55,7 @@ int main(void)
 ## Compilation
 
 ```sh
-my@attack:~$ gcc -static -o shell shell.c
+my@attack:~$ gcc -static shell.c -o shell
 ```
 
 ## Transferring the Binary
