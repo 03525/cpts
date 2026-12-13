@@ -40,7 +40,7 @@ my@attack:~$ echo 0 | sudo tee /proc/sys/kernel/randomize_va_space
 C kodunu 32-bit için derleyelim:
 
 ```sh
-my@attack:~$ gcc -m32 -z execstack -fno-stack-protector bow.c -o bow32
+my@attack:~$ gcc -m32 -z execstack -fno-stack-protector -o bow32 bow.c
 ```
 
 ## Stack RWE Executable

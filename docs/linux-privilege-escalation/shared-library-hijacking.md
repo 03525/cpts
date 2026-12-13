@@ -77,7 +77,7 @@ void dbquery()
 ## Compilation
 
 ```sh
-htb-student@NIX02:~$ gcc -shared -fPIC libshared.c -o /development/libshared.so
+htb-student@NIX02:~$ gcc -shared -fPIC -o /development/libshared.so libshared.c
 ```
 
 ## Privileged Shell

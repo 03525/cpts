@@ -32,7 +32,7 @@ void _init()
 ## Compilation
 
 ```sh
-htb-student@NIX02:~$ gcc -shared -fPIC -nostartfiles shell.c -o /tmp/shell.so
+htb-student@NIX02:~$ gcc -shared -fPIC -nostartfiles -o /tmp/shell.so shell.c
 ```
 
 ## Privileged Shell

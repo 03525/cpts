@@ -23,7 +23,7 @@ int main()
 ### Compilation
 
 ```sh
-htb-student@ubuntu:~$ gcc pwn.c -o /tmp/pwn.exe
+htb-student@ubuntu:~$ gcc -o /tmp/pwn.exe pwn.c
 ```
 
 ### Serving

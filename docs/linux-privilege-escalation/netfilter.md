@@ -7,7 +7,7 @@
 | 5.11 |
 
 ```sh
-htb-student@ubuntu:~$ gcc exploit.c -o exploit
+htb-student@ubuntu:~$ gcc -o exploit exploit.c
 ```
 
 ## [CVE-2022-25636](https://github.com/Bonfee/CVE-2022-25636)
