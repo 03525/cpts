@@ -74,7 +74,7 @@ create
 ## [LOGrotten](https://github.com/whotwagner/logrotten)
 
 ```sh
-htb-student@ubuntu:~$ gcc -o logrotten logrotten/logrotten.c
+htb-student@ubuntu:~$ gcc logrotten/logrotten.c -o logrotten
 ```
 
 ## Creating the Payload
